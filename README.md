@@ -1,11 +1,3 @@
-```
-░▒▓███████▓▒░ ░▒▓██████▓▒░░▒▓███████▓▒░ ░▒▓██████▓▒░    Status      | Intern, Student
-░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░   Focus       | Full-Stack, Systems
-░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░      ░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░   Languages   | Python, TypeScript, C++, Java
-░▒▓█▓▒░░▒▓█▓▒░▒▓████████▓▒░░▒▓██████▓▒░ ░▒▓███████▓▒░   Frameworks  | React, SpringBoot, FastAPI
-░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░             ░▒▓█▓▒░   –––––––––––––––––––––––––––––––––––––––––––––
-░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░             ░▒▓█▓▒░   Learning    | C++, Operating Systems, Neovim
-░▒▓█▓▒░░▒▓█▓▒░▒▓█▓▒░░▒▓█▓▒░▒▓████████▓▒░░▒▓██████▓▒░    Reading     | OSTEP, Klara and the Sun
-```
+Software engineering @ McGill
 
-<!-- ![cityscape](image.png) -->
+[na29.dev](https://na29.dev) · [LinkedIn](https://linkedin.com/in/nathanaudegond) · [nathan@na29.dev](mailto:nathan@na29.dev)
